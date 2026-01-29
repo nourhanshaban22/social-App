@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@theme{
+  --font-family: 'Cairo Variable', sans-serif;
+  --radius-circle:50%;
+}
+@layer base{
+  span,a,label{
+    display: inline-block;
+  }
+}
+@layer components{
+  .btn{
+   @apply cursor-pointer py-2 px-4 space-x-1 border border-gray-400/30 rounded-xl hover:scale-104 transition-transform duration-300
+  }
+  .form-controls{
+    @apply px-4 py-3 border w-full bg-gray-100 border-gray-400/40 rounded-lg focus:outline-none pl-11 focus:border-blue-500 transition-transform duration-300
+  }
+}
+
+/* body {
+  font-family: var(--font-family);
+} */
